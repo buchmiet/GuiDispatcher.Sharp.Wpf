@@ -13,7 +13,7 @@ the platform-neutral `IGuiDispatcher` and `IGuiTimer` contracts.
 <PackageReference Include="GuiDispatcher.Sharp.Wpf" Version="1.1.*" />
 ```
 
-This package pulls in `GuiDispatcher.Sharp` 1.1 or later, below 2.0. WPF is
+This package pulls in `GuiDispatcher.Sharp` 1.1.1 or later, below 2.0. WPF is
 provided by the `Microsoft.WindowsDesktop.App.WPF` framework included with
 .NET for Windows.
 
@@ -60,7 +60,20 @@ returned task completes only after the asynchronous callback finishes.
 - .NET 10 (`net10.0-windows`)
 - WPF
 
-## Releasing
+## NuGet publishing
+
+Publishing uses NuGet Trusted Publishing from GitHub Actions, without a stored
+API key. Configure this policy on nuget.org before pushing the first release
+tag:
+
+| Field | Value |
+|-------|-------|
+| Repository owner | `buchmiet` |
+| Repository | `GuiDispatcher.Sharp.Wpf` |
+| Workflow file | `publish-nuget.yml` |
+| Environment | `production` |
+
+### Releasing
 
 Releases are cut by pushing a `vX.Y.Z` tag. Before tagging:
 
@@ -70,3 +83,5 @@ Releases are cut by pushing a `vX.Y.Z` tag. Before tagging:
 3. Commit both changes.
 4. Tag and push: `git tag vX.Y.Z && git push origin vX.Y.Z`.
 
+For a coordinated release of the complete package family, follow the
+[family release guide](https://github.com/buchmiet/GuiDispatcher.Sharp/blob/main/RELEASING_FAMILY.md).

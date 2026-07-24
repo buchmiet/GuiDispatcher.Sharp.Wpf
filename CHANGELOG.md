@@ -16,3 +16,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `WpfGuiTimer` and one-shot scheduling backed by WPF's `DispatcherTimer`.
 - Integration tests running on a real WPF STA thread and dispatcher loop.
 
+### Changed
+
+- Requires `GuiDispatcher.Sharp` 1.1.1 or later, below 2.0.
