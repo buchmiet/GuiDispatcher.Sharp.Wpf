@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>GuiDispatcher.Sharp.Wpf</RootNamespace>
+
+    <PackageId>GuiDispatcher.Sharp.Wpf</PackageId>
+    <Version>1.1.1</Version>
+    <Authors>Lukasz Buchmiet</Authors>
+    <Description>WPF implementation of GuiDispatcher.Sharp for .NET 10.</Description>
+    <PackageTags>dispatcher;ui;gui;thread;timer;wpf;windows</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/buchmiet/GuiDispatcher.Sharp.Wpf</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/buchmiet/GuiDispatcher.Sharp.Wpf</PackageProjectUrl>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="GuiDispatcher.Sharp" Version="[1.1.0,2.0.0)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="tests/**" />
+    <None Remove="tests/**" />
+    <EmbeddedResource Remove="tests/**" />
+    <Content Remove="tests/**" />
+    <ApplicationDefinition Remove="tests/**" />
+    <Page Remove="tests/**" />
+  </ItemGroup>
+
+</Project>
+
