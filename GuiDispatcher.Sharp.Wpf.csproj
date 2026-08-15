@@ -9,7 +9,7 @@
     <RootNamespace>GuiDispatcher.Sharp.Wpf</RootNamespace>
 
     <PackageId>GuiDispatcher.Sharp.Wpf</PackageId>
-    <Version>1.1.1</Version>
+    <Version>1.1.2</Version>
     <Authors>Lukasz Buchmiet</Authors>
     <Description>WPF implementation of GuiDispatcher.Sharp for .NET 10.</Description>
     <PackageTags>dispatcher;ui;gui;thread;timer;wpf;windows</PackageTags>
@@ -21,7 +21,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="GuiDispatcher.Sharp" Version="[1.1.1,2.0.0)" />
+    <PackageReference Include="GuiDispatcher.Sharp" Version="[1.1.2,2.0.0)" />
   </ItemGroup>
 
   <ItemGroup>

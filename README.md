@@ -13,7 +13,7 @@ the platform-neutral `IGuiDispatcher` and `IGuiTimer` contracts.
 <PackageReference Include="GuiDispatcher.Sharp.Wpf" Version="1.1.*" />
 ```
 
-This package pulls in `GuiDispatcher.Sharp` 1.1.1 or later, below 2.0. WPF is
+This package pulls in `GuiDispatcher.Sharp` 1.1.2 or later, below 2.0. WPF is
 provided by the `Microsoft.WindowsDesktop.App.WPF` framework included with
 .NET for Windows.
 
